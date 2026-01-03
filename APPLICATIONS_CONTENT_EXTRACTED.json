@@ -1,0 +1,504 @@
+{
+  "applications": [
+    {
+      "slug": "automotive",
+      "title": "Automotive",
+      "description": [
+        "The automotive industry demands reliable sump and transfer pumps for manufacturing processes including parts stamping, assembly, machining, painting and washing. Pitbull sump and wastewater pumps can handle wastewater with debris, paint sludge, hot condensate, and abrasives (such as machining chips) without clogging. Our pumps are resistant to corrosive liquids or chemicals. Custom pumps are also available for oil separator applications such as oil skimming or recovery."
+      ],
+      "caseStudies": [
+        {
+          "title": "Foundry All Pneumatic Pump",
+          "url": "/case-studies/foundry-all-pneumatic-pump",
+          "description": "Read how an automotive manufacturing facility in Ohio used a Pitbull Pump to successfully solve its problems pumping foundry sand and wash-down water"
+        }
+      ],
+      "applications": [
+        "Chip, grinding and turning waste sumps",
+        "Hydromation sumps, coolant with metal chips",
+        "Machining chip and coolant sumps",
+        "Overhead spray washer service",
+        "Paint sludge and water sumps",
+        "Sand, ash sumps in foundry plants",
+        "Waste, trash and Sewage pumps",
+        "Waste hydraulic oil sumps",
+        "Filter-press feed, plating and misc. waste stream pumps",
+        "Automatic indexing vacuum assist & gravity feed filter sumps",
+        "Vacuum drum filtration pumps",
+        "Hot condensate sumps",
+        "Lapping compound transfer pumps",
+        "Plating and prep services",
+        "Acid caustic parts cleaner circulation pumps",
+        "Porcelain coating lines, constant feed (dual) water based pumps",
+        "Tramp oil skimmer service separator pumps",
+        "Slop oil recovery"
+      ]
+    },
+    {
+      "slug": "chemical-petrochemical",
+      "title": "Chemical & Petrochemical",
+      "description": [
+        "Pitbull pneumatic displacement pumps are the low-maintenance industrial pump of choice for the chemical and petrochemical industries, and are widely used for chemical sumps, tank farm sumps, caustic sludge filter-press, and explosion-proof environments. This positive displacement petrochemical pump is resistant to process and waste stream fluids used in the chemical and petrochemical industries, ranging from cyclohexane to sulfuric acid. It's simple pneumatic displacement design can handle low/high pH, slurries, debris, trash, abrasives, hot condensate, sludge or other viscous materials. Our industrial positive displacement petrochemical pump has a hollow chamber design with full pipe diameter passageways, ensuring that solids and sludges won't get clogged. The pneumatic design principle doesn't require impellers, diaphragms, seals, or electric motors, allowing debris to easily move through the pump. Other conventional pump technologies may clog and wear due to the thick, abrasive materials found in the chemical and petrochemical industries."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Acid waste sumps",
+        "Brine recirculation sumps",
+        "Carbon slurry transfer",
+        "Carbon waste sumps",
+        "Caustic sludge filter press pump",
+        "Chemical sumps",
+        "Cyclohexane spill pump",
+        "Dike area, containment sump",
+        "Dilute foaming agent sump",
+        "Elevator pit sumps",
+        "Explosion-proof area sumps",
+        "General outdoor run-off sumps",
+        "Herbicide waste sump",
+        "Hot condensate return pumps",
+        "Knockout pots (under vacuum)",
+        "MEK",
+        "Methyl chloride condensate return pump",
+        "Mixed solvent with trash",
+        "Nitric acid - NaOH",
+        "Oil skimming and separating",
+        "Phosphoric acid and carbon slurry transfer",
+        "Sludge dewatering/filter-press feed",
+        "Sludge thickener underflow",
+        "Sulfuric acid unloading area sumps",
+        "Tanker farm sumps",
+        "Tanker unloading sump",
+        "Titanium dioxide slurry transfer",
+        "Transferring very abrasive slurries",
+        "Waste fat and water",
+        "Water/oil separator",
+        "300 F. sulfuric acid with abrasives sump"
+      ]
+    },
+    {
+      "slug": "food-processing-meat-packing-poultry",
+      "title": "Food Processing, Meat Packing & Poultry",
+      "description": [
+        "Food processing, meat packing and poultry processing plants need reliable industrial sump and transfer pumps that can handle runoff solids that may be stringy, large, sticky, caustic, oily, or contain food, animal and packaging debris. Pitbull pneumatic displacement pumps have a unique design that can pump food processing debris without clogging. Our food processing pumps are manufactured in the United States from high-quality materials, ensuring you're left with a pump that will last for years to come. The pumps are pneumatic, which means there's no need for motors or their controls. The simple design has a hollow chamber and two check valves, so there are no impellers, diaphragms, or seals. The hollow chamber with full pipe diameter passageways make it easy for solids such as food stuffs and animal byproducts to pass through.",
+        "Watch the Pitbull Pump video for a demonstration of how stringy solids pass through the food processing pump's wide-open passages, and read about how our pneumatic-operated pumps solved tough issues at a Midwest packing house and a Canadian grocery store chain."
+      ],
+      "caseStudies": [
+        {
+          "title": "Industrial Pump Packing House",
+          "url": "/case-studies/industrial-pump-packing-house",
+          "description": "Pneumatic-operated pumps solved tough issues at a Midwest packing house"
+        },
+        {
+          "title": "Industrial Sump Pump Case Study - Grocery Store",
+          "url": "/case-studies/industrial-sump-pump-case-study-grocery-store",
+          "description": "Pneumatic-operated pumps solved tough issues at a Canadian grocery store chain"
+        }
+      ],
+      "applications": [
+        "Food processing",
+        "Pre-USDA bulk wet fruits and vegetable wash and handling",
+        "Fruit and vegetable waste",
+        "Hot Oil",
+        "Flavor coatings",
+        "Shear sensitive transfer; live fish, shell fish",
+        "Meat packing",
+        "Blood, offal and rendering waste",
+        "Fats",
+        "Chicken offals",
+        "Float",
+        "Paunch waste",
+        "Cheese, whey and water",
+        "Perishables; fruit, live fish, live shrimp, vegetables",
+        "Packing plant waste",
+        "Grain/food transfer",
+        "Grain handling area sumps",
+        "Condensate return pumps",
+        "Corrosives sumps",
+        "Solids handling effluent transfer including cans"
+      ]
+    },
+    {
+      "slug": "general-industrial",
+      "title": "General Industrial",
+      "description": [
+        "Pitbull Pumps provides solutions for common industrial pump applications in various industrial environments. Industrial pumps are required to handle a wide range of applications including pumping sludge, debris, chemicals, abrasives, and caustic materials. Pitbull Pumps were designed as a unique and simple solution to the frequent failures of centrifugal and diaphragm pumps operating in harsh industrial pump applications. Consisting of a hollow chamber and two check valves, debris and solids move freely through its wide internal passages without clogging. Since the wetted internal surfaces consist only of 2 check valves, chemical and abrasives resistance is another benefit of the Pitbull Pump's innovative approach. Old pumps can breakdown which may lead to water or sewage overflowing into the surrounding areas. Although there are companies that provide sewage cleanup for your business or home, by replacing old pumps with Pitbull pumps, you can prevent sewage leaks in the first place."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Food processing",
+        "Acid sludge transfer",
+        "Aggregate washing",
+        "API gravity separators",
+        "Carbide slurries",
+        "Constant flow systems, dual pump, water based",
+        "Distillers",
+        "Dry pipe, transfer",
+        "Elevator and loading dock sump dewatering",
+        "Filter press feed",
+        "Floating debris",
+        "Floc",
+        "Groundwater",
+        "Heavy abrasives",
+        "Higher flow rate replacement pump",
+        "Hot condensate return",
+        "Hiot soapstone service",
+        "Lapping compound circulation",
+        "Large and string materials",
+        "Low NPSH available services",
+        "Mill scale",
+        "Overflow catch tanks, explosion-proof areas",
+        "Paint scum",
+        "Parts washer service",
+        "Plate and frame filter press service",
+        "Porcelain coating lines",
+        "Precoated filterpress applications",
+        "Raw sewage",
+        "Run off oil sumps",
+        "Sand",
+        "Self priming (transfer)",
+        "Separator services",
+        "Shear sensitive compounds such as latex, various polymers, precipitates",
+        "Shear sensitive transfer of live fish or other organisms",
+        "Silt",
+        "Skimmer",
+        "Slop oils",
+        "Slurries",
+        "Solids",
+        "Solvents",
+        "Steam tunnel sumps",
+        "Tank pump out",
+        "Thin film distillers, evaporators",
+        "Tramp oil",
+        "Variable head applications (variable consistency sludge)",
+        "Viscous services",
+        "Waste and trash (rags, plastic bags, rubber gloves, wire ties)",
+        "Waste water from engine cleaning machines",
+        "Water with toluene"
+      ]
+    },
+    {
+      "slug": "grain-processing",
+      "title": "Grain Processing",
+      "description": [
+        "Grain processing plants need reliable industrial sump pumps for runoff, wash down areas, spent grain, or waste mash. Most pumps repeatedly clog and fail from the demands of pumping debris and slurry. The unique pneumatic displacement design of Pitbull Pumps' solid handling grain pump allows the movement of slurries and solids through its wide passages without clogging. These pumps have a simple yet effective design that involves a hollow chamber and two check valves, making them ideal for various applications involved in grain processing. This pneumatic powered pump doesn't require electric motors, impellers, diaphragms, or seals. Conventional pumps typically struggle to handle solids, debris, and thick or corrosive sludges. Thanks to the solid handling grain pump's simple design, spent grains, mash or washdown solids are no trouble. In addition, the product is explosion-proof. The pneumatic design keeps everyone safe from shock hazards, reduces installation costs and requires significantly less maintenance.",
+        "Pitbull Pumps are manufactured entirely in the United States from high-quality materials, ensuring you're left with a pump that will hold up for years to come. Our durable materials are also resistant to corrosion and abrasion."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Coal pit, powerhouse sumps",
+        "Condensate return",
+        "Hot liquid sumps",
+        "Outdoor run-off sumps",
+        "Spent grain sumps",
+        "Rail car and grain trailer unloading sumps",
+        "Vitamin E plants",
+        "Wash down areas",
+        "Waste mash"
+      ]
+    },
+    {
+      "slug": "metal-finishing-plating",
+      "title": "Metal Finishing & Plating",
+      "description": [
+        "Metal finishing and plating processes use significant amounts of water for cleaning, rinsing, and the treatment and neutralization of plating chemicals. The waste stream must be collected and often dewatered for disposal by a combination of industrial submersible pumps and filter-press feed pumps. Industrial pumps used in metal finishing plants must be able to handle strong acids, bases, heavy metal or oil-containing waste. Pitbull Pumps' industrial submersible pumps are ideal for metal finishing and plating applications. Their simple design foregoes impellers, shafts and seals, motors and diaphragms that often fail from exposure to such a corrosive environment. The pumps are powered by air, meaning there's no need for an electric motor. The hollow design of the pump chamber allows it to handle solids, oil waste, and many other byproducts of metal finishing and plating. At Pitbull Pump, we use highest quality, corrosion resistant materials that can withstand many of the high and low pH solutions of metal finishing and plating applications. This ensures that your industrial submersible pump will last for years to come.",
+        "Pitbull pumps have staying power - even in the toughest metal finishing environments. Read our case study on Castle Metal Finishing Corp. and the two Pitbull submersible pumps it's been running for more than 30 years."
+      ],
+      "caseStudies": [
+        {
+          "title": "Submersible Industrial Pumps Stay the Course",
+          "url": "/case-studies/submersible-industrial-pumps-stay-the-course",
+          "description": "Castle Metal Finishing Corp. and the two Pitbull submersible pumps it's been running for more than 30 years"
+        }
+      ],
+      "applications": [
+        "Grit chambers",
+        "Sludge transfer",
+        "Dewatering",
+        "Sewage lift",
+        "Hot condensate",
+        "Dirt/debris/oil/grease waste water",
+        "Oil Water Separators",
+        "Non-emulsifying water and hydrocarbon pumping",
+        "Metals recovery",
+        "Sludge dewatering",
+        "Disc grinding slurry",
+        "Neutralizing sumps",
+        "Grit sumps",
+        "Plating",
+        "Acid neutralizing tanks and sumps",
+        "Sludge dewatering/filter-press feed",
+        "Slurry transfer"
+      ]
+    },
+    {
+      "slug": "mining",
+      "title": "Mining",
+      "description": [
+        "Heavy duty industrial pumps are used in the mining industry for dewatering, sludge/slurry transfer, runoff, and wash down areas, and must be able to handle solids, slurries, sludge, and acidic conditions. Pitbull pneumatic displacement pumps have a simple, rugged design that doesn't require impellers, seals, diaphragms or motors. Eliminating those components also eliminates their failure due to erosion, corrosion and wear. The Pitbull Pump design also limits the possibility of clogging with wide-open passages that allow solids to flow freely, reducing your maintenance costs and saving considerable manpower over the service life. Pitbull Pumps industrial mining pumps are designed and manufactured in the United States using only the highest quality materials to insure their durability and longevity. Whatever you are mining for, be it for Uranium Production or Coal Production, we can help make the process a lot easier."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Coal mine sumps and belt transfer areas",
+        "Sludge and slurry transfer",
+        "Coal and coke fines",
+        "Outdoor run-off sumps",
+        "Wash down areas",
+        "Coal pit, powerhouse sumps",
+        "Condensate return",
+        "Copper mine sumps",
+        "Copper extraction fluids and waste streams",
+        "Sulfuric acid tank car unloading",
+        "Acid and refinery sludge transfer",
+        "Salt mine sumps",
+        "Dewatering sumps"
+      ]
+    },
+    {
+      "slug": "pharmaceutical",
+      "title": "Pharmaceutical",
+      "description": [
+        "Industrial pumps in pharmaceutical plant applications are often used for waste streams, runoff, or tank car unloading. Pumps in these environments may encounter acids, slurries, sludge, or oil handling, with or without trash present, and need to be compatible with these demands. Pitbull Pumps have a unique design that allows one pump to tackle all these problems with an innovative approach: a pneumatic displacement pump with no seals, shafts, or diaphragm. Full pipe passages allow trash, slurries, and sludge to flow through without clogging."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Acid sumps",
+        "Aqueous waste streams, solvents",
+        "Contaminant isolated sumps",
+        "Explosion proof area pumps",
+        "Sludge thickener underflow",
+        "Transferring very abrasive slurries",
+        "Chemical sumps",
+        "Knockout pots (under vacuum)",
+        "Sulphuric acid unloading sumps",
+        "Sludge dewatering/filter-press feed",
+        "Titanium dioxide slurry transfer",
+        "Onboard oil cleanup and recovery",
+        "Oil skimming pump to feed water/oil separator",
+        "Oil skimming, separating",
+        "Multiple entry (sink, overflow, drain, etc.)",
+        "Carbon waste sumps",
+        "Elevator pit sumps",
+        "Methyl chloride condensate return pump",
+        "Carbon waste sump",
+        "General outdoor run-off sumps",
+        "Acid waste sumps",
+        "Tanker unloading sumps",
+        "Mixed solvent with trash",
+        "Tank farm sump services",
+        "Phosphoric acid and carbon slurry transfer",
+        "Hot condensate return pumps",
+        "Waste water and solvent transfer",
+        "Dilute foaming agent sump",
+        "Caustic sludge filter press pump",
+        "300 F. sulfuric acid w/abrasives sump",
+        "Nitric acid and NaOH",
+        "MEK and cyclohexane",
+        "Elevator sumps",
+        "Brine recirculation and sumps"
+      ]
+    },
+    {
+      "slug": "power-industry",
+      "title": "Power Industry",
+      "description": [
+        "A key challenge for wastewater pumps in power and coal industry applications is the handling of abrasives, often at low to medium flow rates. Limestone or fly ash slurries, gypsum or bottom ash, boiler slag, chunks or clinkers create a maintenance nightmare for most pumps. Pitbull Pump offers specialized pump solutions for applications in the power industry. This pump is uniquely capable of handling the abrasives and solids under low gpm conditions that are common in coal industry applications. The simple and rugged design of the air-operated Pitbull Pump allows slurries or clinkers to flow through easily, and it lacks the internal parts that can fail from abrasive wear.",
+        "Read how Pitbull Pumps provided a maintenance-free solution for a Texas power plant, or how a Pitbull coal-handling sump solved a medium to low-flow slurry application problem for a Midwest power plant."
+      ],
+      "caseStudies": [
+        {
+          "title": "Texas Power Plant",
+          "url": "/wp-content/uploads/2015/11/2Texas-Power-P.pdf",
+          "description": "Provided a maintenance-free solution for a Texas power plant"
+        },
+        {
+          "title": "Midwest Power Plant",
+          "url": "/wp-content/uploads/2015/11/pr1210.pdf",
+          "description": "Pitbull coal-handling sump solved a medium to low-flow slurry application problem"
+        }
+      ],
+      "applications": [
+        "Abrasives pumps",
+        "Ash, Pyrite and coal slope belt transfer sumps",
+        "Ash slurry pumps",
+        "Boiler blow down pumps",
+        "Boiler slag",
+        "Clinker grinder sumps and washdown areas",
+        "Coal and coke fines",
+        "Coal and coke pile run-off",
+        "Coal car dumper sumps",
+        "Coal crusher sumps",
+        "Cooling water intake screen wash pumps (with live fish and debris)",
+        "Fly ash/bottom ash sumps",
+        "Gypsum slurry pumps",
+        "Hot condensate, boiler blow down sumps",
+        "Lime crusher sumps",
+        "Lime slurry transfer pumps",
+        "Miscellaneous run-off and trash sumps",
+        "Mule haul sumps, coal and water",
+        "Screen wash debris sumps",
+        "Scrubber slurry pumps",
+        "Turbine room sumps"
+      ]
+    },
+    {
+      "slug": "pulp-paper-wood-products",
+      "title": "Pulp, Paper & Wood Products",
+      "description": [
+        "The pulp, paper and wood products industries requires pumps capable of solids and trash handling while also being corrosion and abrasion resistant. Sump pumps within hydropulper locations need to handle trash that may include rope, wire, plastic, and metal debris. Sumps from the wet fiber screening, pressing, and wood digestion processes need to be not only corrosion and abrasion resistant, but also able to handle paper fiber or wood chips.",
+        "Pitbull Pumps offers pneumatic trash pumps for pulp, paper, and wood product applications. They're reliable when other pumps fail because their unique pneumatic displacement design can handle trash, slurries, and sludge without clogging. The pumps' simple design works best for a variety of applications dealing with solids such as pulp, paper, and wood. The design includes a hollow chamber with two check valves and full pipe diameter passages. There are no impellers, diaphragms, seals, or motors."
+      ],
+      "caseStudies": [],
+      "applications": [
+        "Belt conveyor sumps",
+        "Caustic transfer services including, black, green & white liquor",
+        "Clarifier underflow",
+        "Contaminated effluent services",
+        "DAF system sludge",
+        "Debarking and chip sumps",
+        "Hydropulper sumps",
+        "Hot condensate return and transfer",
+        "Kaolin and lime slurry",
+        "Outside sumps",
+        "Paper coating area sumps",
+        "Press section sumps",
+        "Pulp and paper stock wash down sumps",
+        "Raw sewage and general trash sumps",
+        "Secondary stock sumps",
+        "Sumps around paper coating areas",
+        "Tank car unloading sumps",
+        "Wash down sumps around paper machines, stock chests"
+      ]
+    },
+    {
+      "slug": "steel-metal-refining",
+      "title": "Steel & Metal Refining",
+      "description": [
+        "Pitbull Industrial Pumps offers high-quality pumping solutions for metal and steel refining. Transfer pumps and industrial sumps are used in most every step of the steel manufacturing process from the blast furnace to casting and rolling, and in applications such as pickling, descaling, washdown, dewatering and effluent handling. You would always opt for quality heat treating, so it would only make sense to match that with quality pumps. These pumps are required to handle abrasive slurries, debris, acidic and/or high temperature conditions, or oil pumping, all challenging applications for any pump.",
+        "Pitbull Pumps' metal refining pumping solutions are proven to reliably handle these challenges. Our unique pneumatic displacement design and full pipe passages allow trash, slurries, and sludge to flow through without clogging. Our simple and innovative pump design does not utilize impellers, seals or diaphragms, which can fail under harsh conditions.",
+        "Learn how a Pitbull Pump improved productivity and reliability at a steel plant in Ontario, Canada."
+      ],
+      "caseStudies": [
+        {
+          "title": "Submersible Pump Case Study - Steel Plant",
+          "url": "/case-studies/submersible-pump-case-study-steel-plant",
+          "description": "Pitbull Pump improved productivity and reliability at a steel plant in Ontario, Canada"
+        }
+      ],
+      "applications": [
+        "Belt conveyor sumps",
+        "Acid recovery dike sumps",
+        "Blast furnace skip pit sumps",
+        "Caustic transfer pumps",
+        "Clarifier sumps",
+        "Coke breeze sumps",
+        "Coke plant coal handling sumps",
+        "Cold sheet mill sumps",
+        "Cooling tower sumps",
+        "Electric ARC furnace run-off water collection sumps",
+        "Filter building sumps",
+        "Furnace room sumps",
+        "General sumps - mill scale, oil and grease, trash, rags, wire-ties",
+        "Holding furnace basement sumps",
+        "Hot acid pumps for rolling and finishing mills",
+        "Hot mill hot bed sumps",
+        "Hot condensate return",
+        "Lab sump",
+        "Lime elevator sumps",
+        "Lime slaker pumps",
+        "Moog oil sumps",
+        "Pickling acid sump and transfer pumps",
+        "Pipe mill sumps",
+        "Plating waste sump",
+        "Powerhouse skip pit sumps",
+        "Rolling mill crop pit sumps",
+        "Rolling mill scale sumps",
+        "Saw sumps",
+        "Sewage ejector sumps",
+        "Thickener Filter-press feed pumps",
+        "Thickener underflow pumps",
+        "Tin mill sumps",
+        "Tube mill basement sumps",
+        "White water pumps (water and soluble oil)"
+      ]
+    },
+    {
+      "slug": "water-wastewater-treatment",
+      "title": "Water & Wastewater Treatment",
+      "description": [
+        "Pitbull Pumps are rugged enough to withstand the submersion and continuous flow rates inherent in wastewater pump applications. The Pitbull Pump's unique pneumatic displacement design includes full pipe passages that allow raw sewage, trash, slurries, and sludge to flow through without clogging.",
+        "Read how a Pitbull Pump was able to remove built-up sludge and silt in the reservoirs at a water treatment facility in Ontario, Canada."
+      ],
+      "caseStudies": [
+        {
+          "title": "Positive Displacement Pump Case Study - Water Treatment Plant",
+          "url": "/case-studies/positive-displacement-pump-case-study-water-treatment-plant",
+          "description": "Pitbull Pump was able to remove built-up sludge and silt in the reservoirs at a water treatment facility in Ontario, Canada"
+        }
+      ],
+      "applications": [
+        "Grit chambers",
+        "Primary and secondary sludge transfer",
+        "Dewatering",
+        "Sewage lift",
+        "Tank and truck wash",
+        "Trash, dirt, debris, oil, grease waste water",
+        "Oil water separators",
+        "Non-emulsifying water and hydrocarbon pumping",
+        "Digester feed, raw sewage",
+        "Sewage lift stations",
+        "Sewage sumps with NAOH and Nitric Acid",
+        "Waste water sewage",
+        "Sewage ejector retrofits for Clow, Shone, Expelsor and Yeomans legacy pumps"
+      ]
+    },
+    {
+      "slug": "other",
+      "title": "Other Diverse Industries",
+      "description": [
+        "Pitbull Pumps can be found in many diverse industries that deal with difficult industrial pump applications. The Pitbull Pump has been adopted by electronics plants, biodiesel plants, hospitals, hotels and military bases alike for its reliability. The Pitbull Pump's design makes it compatible with explosion-proof environments and uniquely capable of pumping debris without clogging. Read about one unique application where the Pitbull Pump was chosen for its gentle and non-shearing, motor-free pumping action to transfer live fish, crabs and other marine life without harm."
+      ],
+      "caseStudies": [
+        {
+          "title": "Live Marine Life Transfer",
+          "url": "/wp-content/uploads/2015/11/2HL_P.pdf",
+          "description": "Pitbull Pump chosen for its gentle and non-shearing, motor-free pumping action to transfer live fish, crabs and other marine life without harm"
+        }
+      ],
+      "applications": [
+        "Bio-Diesel: waste, slurries, effluent treatment, explosion proof areas, grain sumps",
+        "Blending plants: varied",
+        "Cement, Rock and Gravel Quarries: explosion proof areas, waste, sludge, slurries",
+        "Ceramics, Porcelain: ceramic waste stream sumps",
+        "Electronics: metals recovery, sludge dewatering",
+        "Engineering Firms: custom pumps and configurations",
+        "Environmental: oil/water recovery and separation, live fish/organisms",
+        "Facility Utilities: brine recirculation, condensate returns",
+        "Fish farms: live fish, shellfish, organisms",
+        "Glass Plants: grinding sludge, wastewater sumps with glass",
+        "Government Nuclear Weapons Facilities: radioactive waste sludge",
+        "Hospitals: brine recirculation, condensate returns, fiber laden wastewater, sewage",
+        "Hotels: condensate returns, fiber laden wastewater, sewage",
+        "Incinerators: ash handling",
+        "Leather Tanning: tanning waste sumps",
+        "Military Bases: armored vehicle wash mud/grease/debris, condensate returns, sewage, fiber laden wastewater",
+        "Mold Makers: water based mold coat services",
+        "Navy: shipboard sewage, hot condensate",
+        "Non-emulsifying: water/hydrocarbon pumping",
+        "Oil Water Separators: oil/water recovery & separation",
+        "Paint Pigment: slurry transfer, TiO2 dewatering, paint scum pumps",
+        "Printing: ink transfer pumps, waste ink sumps",
+        "Recycling and Battery Plants: lead, acid and plastic waste transfer, metals recovery, filter press/sludge dewatering, battery case smasher/washer sumps",
+        "Refractory: grit sumps, slurry pumps",
+        "Shear Sensitive Transfer: latex, polymers",
+        "Starch Plants: waste, slurries, effluent treatment, explosion proof areas, grain sumps",
+        "Stone Cutting: cutting wheel and grinding swarf",
+        "Tank & Truck Wash: dirt/debris/oil/grease waste water",
+        "Textile: stonewashing slurry, commercial laundry, fiber laden wastewater",
+        "Tire and Rubber: soapstone slurry, rubber pellets, hot talc solution sumps, kaolin clay circulation service, hot condensate",
+        "Train Yards, Stations and Terminals: raw sewage, waste/trash sumps, truck, train and bus wash",
+        "Universities: brine recirculation, condensate returns",
+        "Waterjet Cutting: spent garnet slurry"
+      ]
+    }
+  ]
+}

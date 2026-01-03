@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+pitbullpumps.com	TRUE	/	FALSE	1999999999	PHPSESSID	re3ugu84rd5i556brdqpinf0fq
+pitbullpumps.com	TRUE	/	FALSE	1999999999	wordpress_test_cookie	WP%20Cookie%20check
+.pitbullpumps.com	TRUE	/	FALSE	1999999999	__cf_bm	9eFnZ503pC_3P2tMo0vD1d2h3neWE0Ift4SZ7zvU0.U-1767405861-1.0.1.1-73KD_Rbmfk3Qd3OH7MlpMWbsQBr.91.LeSsT.AlcmS0I7hY3U9UV9.Ok4syMdLM3eMd6Mo6QNIt_pKNoe6se6oteqpU7SE4th7a4zvrExsw
+pitbullpumps.com	TRUE	/	FALSE	1999999999	SameSite	None
+

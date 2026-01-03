@@ -1,0 +1,147 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 02 Jan 2026 21:00:01 at https://pitbullpumps.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://pitbullpumps.com/ -O1 "C:\Users\Ian\OneDrive\Desktop\pitbull\pitbull" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:00:42	Error: 	"Forbidden" (403) at link https://pitbullpumps.com/xmlrpc.php (from https://pitbullpumps.com/)
+21:01:09	Error: 	"Forbidden" (403) at link https://pitbullpumps.com/xmlrpc.php?rsd (from https://pitbullpumps.com/)
+21:03:32	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/css/nav.png (from https://pitbullpumps.com/wp-content/themes/tower/css/hoverex-all.css?ver=6.8.3)
+21:03:32	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=22
+21:03:32	Warning: 	File has moved from https://pitbullpumps.com/?p=22 to https://pitbullpumps.com/about/
+21:03:32	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=540
+21:03:32	Warning: 	File has moved from https://pitbullpumps.com/?p=540 to https://pitbullpumps.com/team/
+21:03:32	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=46
+21:03:32	Warning: 	File has moved from https://pitbullpumps.com/?p=46 to https://pitbullpumps.com/technology/
+21:03:32	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=24
+21:03:32	Warning: 	File has moved from https://pitbullpumps.com/?p=24 to https://pitbullpumps.com/products/
+21:03:34	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=32
+21:03:34	Warning: 	File has moved from https://pitbullpumps.com/?p=32 to https://pitbullpumps.com/products/submersible-pumps/
+21:03:54	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=34
+21:03:54	Warning: 	File has moved from https://pitbullpumps.com/?p=34 to https://pitbullpumps.com/products/transfer-pumps/
+21:03:54	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=36
+21:03:54	Warning: 	File has moved from https://pitbullpumps.com/?p=36 to https://pitbullpumps.com/products/filter-press-pumps/
+21:03:54	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=38
+21:03:54	Warning: 	File has moved from https://pitbullpumps.com/?p=38 to https://pitbullpumps.com/products/hot-condensate-return-pumps/
+21:03:54	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=40
+21:03:54	Warning: 	File has moved from https://pitbullpumps.com/?p=40 to https://pitbullpumps.com/products/custom-pumps/
+21:03:54	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=150
+21:03:54	Warning: 	File has moved from https://pitbullpumps.com/?p=150 to https://pitbullpumps.com/resources/
+21:03:55	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=335
+21:03:55	Warning: 	File has moved from https://pitbullpumps.com/?p=335 to https://pitbullpumps.com/sub-application/
+21:03:55	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=704
+21:03:55	Warning: 	File has moved from https://pitbullpumps.com/?p=704 to https://pitbullpumps.com/sub-application/submersible-pump/
+21:03:55	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=706
+21:03:55	Warning: 	File has moved from https://pitbullpumps.com/?p=706 to https://pitbullpumps.com/sub-application/transfer-pump/
+21:03:58	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=700
+21:03:58	Warning: 	File has moved from https://pitbullpumps.com/?p=700 to https://pitbullpumps.com/sub-application/filter-press-feed-pump/
+21:04:00	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=698
+21:04:00	Warning: 	File has moved from https://pitbullpumps.com/?p=698 to https://pitbullpumps.com/sub-application/condensate-return-pump/
+21:04:04	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=702
+21:04:04	Warning: 	File has moved from https://pitbullpumps.com/?p=702 to https://pitbullpumps.com/sub-application/self-priming-suction-lift-pump/
+21:04:07	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=351
+21:04:07	Warning: 	File has moved from https://pitbullpumps.com/?p=351 to https://pitbullpumps.com/resources/specifications/
+21:04:14	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=587
+21:04:14	Warning: 	File has moved from https://pitbullpumps.com/?p=587 to https://pitbullpumps.com/resources/news/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1108
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=1108 to https://pitbullpumps.com/case-studies/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=44
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=44 to https://pitbullpumps.com/applications/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=270
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=270 to https://pitbullpumps.com/applications/automotive/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=274
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=274 to https://pitbullpumps.com/applications/chemical-petrochemical/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=276
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=276 to https://pitbullpumps.com/applications/food-processing-meat-packing-poultry/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=284
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=284 to https://pitbullpumps.com/applications/general-industrial/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=288
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=288 to https://pitbullpumps.com/applications/grain-processing/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=292
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=292 to https://pitbullpumps.com/applications/metal-finishing-plating/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=302
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=302 to https://pitbullpumps.com/applications/mining/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=305
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=305 to https://pitbullpumps.com/applications/pharmaceutical/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=308
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=308 to https://pitbullpumps.com/applications/power-industry/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=313
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=313 to https://pitbullpumps.com/applications/pulp-paper-wood-products/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=318
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=318 to https://pitbullpumps.com/applications/steel-metal-refining/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=320
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=320 to https://pitbullpumps.com/applications/water-wastewater-treatment/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=322
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=322 to https://pitbullpumps.com/applications/other/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=26
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=26 to https://pitbullpumps.com/contact-us/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1091
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=1091 to https://pitbullpumps.com/pitbull-pumps-news-signup/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=2465
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=2465 to https://pitbullpumps.com/velocity-a-defining-feature-of-industrial-pumps/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=2441
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=2441 to https://pitbullpumps.com/case-studies/submersible-pumps-clear-the-way/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=48
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=48 to https://pitbullpumps.com/terms-conditions/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=50
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=50 to https://pitbullpumps.com/privacy-policy/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=52
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=52 to https://pitbullpumps.com/sitemap/
+21:04:18	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=191
+21:04:18	Warning: 	File has moved from https://pitbullpumps.com/?p=191 to https://pitbullpumps.com/support/
+21:04:19	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/desaturate.svg (from https://pitbullpumps.com/wp-content/themes/tower/style.css)
+21:04:19	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/img/headborder.png (from https://pitbullpumps.com/wp-content/themes/tower/style.css)
+21:04:19	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/img/layer-prev_hover.png (from https://pitbullpumps.com/wp-content/themes/tower/style.css)
+21:04:19	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/img/layer-next_hover.png (from https://pitbullpumps.com/wp-content/themes/tower/style.css)
+21:04:19	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1274
+21:04:19	Warning: 	File has moved from https://pitbullpumps.com/?p=1274 to https://pitbullpumps.com/industrial-sump-pumps-explosion-proof-environments/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1296
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1296 to https://pitbullpumps.com/case-studies/refinery-pneumatic-pump/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1300
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1300 to https://pitbullpumps.com/case-studies/foundry-all-pneumatic-pump/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1358
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1358 to https://pitbullpumps.com/case-studies/industrial-pump-packing-house/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1395
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1395 to https://pitbullpumps.com/case-studies/industrial-sump-pump-case-study-grocery-store/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=2344
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=2344 to https://pitbullpumps.com/case-studies/submersible-industrial-pumps-stay-the-course/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1737
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1737 to https://pitbullpumps.com/solids-concentration-and-industrial-sump-pumps/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1658
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1658 to https://pitbullpumps.com/sump-pumps-high-heat-dilemma/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1337
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1337 to https://pitbullpumps.com/industrial-pump-pneumatic-controls/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1692
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1692 to https://pitbullpumps.com/case-studies/positive-displacement-pump-case-study-water-treatment-plant/
+21:04:21	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1624
+21:04:21	Warning: 	File has moved from https://pitbullpumps.com/?p=1624 to https://pitbullpumps.com/case-studies/submersible-pump-case-study-steel-plant/
+21:04:23	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1449
+21:04:23	Warning: 	File has moved from https://pitbullpumps.com/?p=1449 to https://pitbullpumps.com/case-studies/submersible-pump-case-study-biofuels-plant/
+21:04:23	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=722
+21:04:23	Warning: 	File has moved from https://pitbullpumps.com/?p=722 to https://pitbullpumps.com/transfer_pump_application_data_sheet_diagram/
+21:04:28	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=849
+21:04:28	Warning: 	File has moved from https://pitbullpumps.com/?p=849 to https://pitbullpumps.com/filter-press-pump-image-copy/
+21:04:28	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=826
+21:04:28	Warning: 	File has moved from https://pitbullpumps.com/?p=826 to https://pitbullpumps.com/sub-application/condensate-return-pump/condensate-pump/
+21:04:28	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=843
+21:04:28	Warning: 	File has moved from https://pitbullpumps.com/?p=843 to https://pitbullpumps.com/condensate_return_pump_application_data_sheet_diagram-2/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=860
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=860 to https://pitbullpumps.com/self-priming-image-copy/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1431
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=1431 to https://pitbullpumps.com/lift-station-pumps-vs-flushable-wipes/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1380
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=1380 to https://pitbullpumps.com/physics-of-industrial-pumps/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1285
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=1285 to https://pitbullpumps.com/resources/news/industrial-pumps-manufacturer-takes-control/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=972
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=972 to https://pitbullpumps.com/resources/news/pitbull-industrial-pumps-website/
+21:04:29	Error: 	"Not Found" (404) at link https://pitbullpumps.com/wp-content/themes/tower/img/glyphicons-halflings-white.png (from https://pitbullpumps.com/wp-content/themes/tower/css/bootstrap.css)
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1084
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=1084 to https://pitbullpumps.com/pitbull-industrial-pumps-manifesto/
+21:04:29	Warning: 	Moved Permanently for https://pitbullpumps.com/?p=1627
+21:04:29	Warning: 	File has moved from https://pitbullpumps.com/?p=1627 to https://pitbullpumps.com/steel-plant-submersible-pump-letter/
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 31 seconds : 707 links scanned, 634 files written (58674077 bytes overall) [48529974 bytes received at 179077 bytes/sec], 15665738 bytes transferred using HTTP compression in 429 files, ratio 25%, 63.0 requests per connection
+(8 errors, 128 warnings, 0 messages)
